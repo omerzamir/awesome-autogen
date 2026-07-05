@@ -2,6 +2,7 @@
 collection of autogen related projects and resources
 
 **Projects**:
+- [IronClaw](https://github.com/IronSecCo/ironclaw): security-hardened sandbox for AutoGen agents. Point an `AssistantAgent`'s code/shell tool at an IronClaw per-session sandbox and untrusted, model-generated code runs with no network, no host filesystem, and no Docker socket. [AutoGen example](https://github.com/IronSecCo/ironclaw/tree/main/examples/integrations/autogen)
 - [AutoGen Examples](^5^): A collection of examples showcasing the capabilities of AutoGen.
 - [AutoGen AGI](^10^): A project focusing on advancing the AutoGen framework for multi-agent conversational systems.
 - [AutoGen Studio Skills Repository](^1^): A curated collection of skills for AutoGen Studio.
